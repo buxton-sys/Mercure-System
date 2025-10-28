@@ -12,7 +12,7 @@ import mongoose from "mongoose";
 import authRoutes from "./routes/authRoutes.js";
 import memberRoutes from "./routes/memberRoutes.js";
 import announcementRoutes from "./routes/announcementsRoutes.js";
-import Member from "./models/Member.js";
+import Member from "./models/member.js";
 import AutomationEngine from "./automation.js";
 import leaderboardRoutes from "./routes/leaderboardRoutes.js";
 
@@ -488,4 +488,5 @@ app.listen(PORT, async () => {
   console.log(`\n🎯 READY TO LOGIN WITH:`);
   console.log(`   Email: kevindelaquez@gmail.com`);
   console.log(`   Password: 867304`);
+
 });
